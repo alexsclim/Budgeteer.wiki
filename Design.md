@@ -4,7 +4,7 @@
 -Budgets page with year -> months budget    
 -Settings page with User setting  
 
-# Settings Page  
+# Profile Settings Page  
 - (change password, avatar email, name info)    
 
 # Budgets Page  
